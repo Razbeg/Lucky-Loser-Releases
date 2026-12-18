@@ -1,6 +1,6 @@
 # Lucky Loser
 
-**[Download for Windows x64 · English](https://github.com/Razbeg/Lucky-Loser-Releases/releases/download/v1.1/Lucky-Loser-English-Windows-x64-v1.1.zip)** &nbsp; · &nbsp; [Russian edition](https://github.com/Razbeg/Lucky-Loser-Releases/releases/download/v1.0/Lucky-Loser-Windows-x64-v1.0.zip) &nbsp; · &nbsp; [All releases](https://github.com/Razbeg/Lucky-Loser-Releases/releases)
+**[Download for Windows x64 · English](https://github.com/Razbeg/Lucky-Loser-Releases/releases/download/v1.2/Lucky-Loser-English-Windows-x64-v1.2.zip)** &nbsp; · &nbsp; [Russian edition](https://github.com/Razbeg/Lucky-Loser-Releases/releases/download/v1.0/Lucky-Loser-Windows-x64-v1.0.zip) &nbsp; · &nbsp; [All releases](https://github.com/Razbeg/Lucky-Loser-Releases/releases)
 
 Twenty years ago, Mark Lovelace played at the US Open. Now he coaches kids in Queens and cheers for his daughter Nova with a sign he made from a pizza box. He thinks he knows what she wants. Then she asks him to read a letter.
 
@@ -12,7 +12,7 @@ Twenty years ago, Mark Lovelace played at the US Open. Now he coaches kids in Qu
 2. Run `LuckyLoser.exe` from the extracted folder. Keep the other files and folders alongside it.
 3. Choose **Start Game** to play both chapters with autosaves. **Scene Select** lets you play one scene on its own without autosaves.
 
-The English edition includes English dialogue, narration, choices, and menus. Some illustrations retain the original Russian lettering. English captions translate key documents, messages, and signs. Press **H** to view the art on its own.
+The English edition includes dialogue, narration, choices, and menus in English. Look closely at the hand-painted signs, letters, and phone screens. The words are part of the artwork, so you can still read them when you hide the dialogue with **H**.
 
 English and Russian editions keep separate saves and settings.
 
