@@ -1,29 +1,32 @@
-# Счастливый неудачник
+# Lucky Loser
 
-**[Скачать игру для Windows x64](https://github.com/Razbeg/Lucky-Loser-Releases/releases/latest/download/Lucky-Loser-Windows-x64-v1.0.zip)** · [Все версии](https://github.com/Razbeg/Lucky-Loser-Releases/releases)
+**[Download for Windows x64 · English](https://github.com/Razbeg/Lucky-Loser-Releases/releases/download/v1.1/Lucky-Loser-English-Windows-x64-v1.1.zip)** &nbsp; · &nbsp; [Russian edition](https://github.com/Razbeg/Lucky-Loser-Releases/releases/download/v1.0/Lucky-Loser-Windows-x64-v1.0.zip) &nbsp; · &nbsp; [All releases](https://github.com/Razbeg/Lucky-Loser-Releases/releases)
 
-Визуальная новелла на русском языке о теннисе, семье и втором шансе.
+Twenty years ago, Mark Lovelace played at the US Open. Now he coaches kids in Queens and cheers for his daughter Nova with a sign he made from a pizza box. He thinks he knows what she wants. Then she asks him to read a letter.
 
-Двадцать лет назад Марк играл на US Open. Теперь он тренирует детей в Квинсе и болеет за дочь с плакатом из коробки от пиццы. У Новы свои планы на будущее. Сумеет ли Марк её услышать?
+*Lucky Loser* is a visual novel about tennis, family, and second chances. The **Prologue** and **Chapter 2, Double Fault**, span 30 scenes. Your first story choice comes at the end of Chapter 2. More of the story is still to come.
 
-В версии 1.0 доступны «Пролог» и глава «Двойная ошибка». В двух главах 30 сцен. В конце второй главы вы сделаете первый сюжетный выбор. История ещё не завершена.
+## Getting started
 
-## Запуск
+1. Download the ZIP for your preferred language and extract the whole folder.
+2. Run `LuckyLoser.exe` from the extracted folder. Keep the other files and folders alongside it.
+3. Choose **Start Game** to play both chapters with autosaves. **Scene Select** lets you play one scene on its own without autosaves.
 
-Распакуйте ZIP целиком и откройте `LuckyLoser.exe`. Оставьте остальные файлы и папки рядом с программой.
+The English edition includes English dialogue, narration, choices, and menus. Some illustrations retain the original Russian lettering. English captions translate key documents, messages, and signs. Press **H** to view the art on its own.
 
-**«Начать игру»** запускает обе главы подряд с автосохранениями. Через **«Выбрать сцену»** можно пройти одну сцену отдельно без автосохранения.
+English and Russian editions keep separate saves and settings.
 
-## Управление
+## Controls
 
-| Действие | Кнопки |
+| Action | Mouse or keyboard |
 | --- | --- |
-| Дальше | Левая кнопка мыши, Enter или пробел |
-| Назад | Колесо вверх или Page Up |
-| Меню | Правая кнопка мыши или Esc |
-| Скрыть или вернуть текст | H |
-| История | L |
-| Авторежим | A |
-| Пропустить прочитанное | Удерживайте Ctrl |
-| Быстрое сохранение | F5 |
-| Быстрая загрузка | F9 |
+| Finish the current line or advance | Left click, Enter, or Space |
+| Go back | Scroll up or Page Up |
+| Open or close the menu | Right click or Esc |
+| Hide or show text | H |
+| Open history | L |
+| Toggle auto-advance | A |
+| Skip text you’ve already read | Hold Ctrl |
+| Quicksave | F5 |
+| Quickload | F9 |
+
